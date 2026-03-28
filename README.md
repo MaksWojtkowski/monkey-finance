@@ -37,7 +37,7 @@ Remember Dexter, the cheeky capuchin monkey from the movie *Night at the Museum*
 
 *(Click the image below to watch the legendary scene on YouTube!)*
 
-[http://googleusercontent.com/image_collection/image_retrieval/3888067448764604939](https://www.youtube.com/watch?v=f-DgdMpSo7c)
+[![Dexter Monkey](https://img.youtube.com/vi/f-DgdMpSo7c/hqdefault.jpg)](https://www.youtube.com/watch?v=f-DgdMpSo7c)
 
 ---
 <a id="wersja-polska"></a>
@@ -79,4 +79,4 @@ Kojarzysz Dextera, sprytną kapucynkę z filmu *Noc w Muzeum*, która regularnie
 
 *(Kliknij w obrazek poniżej, żeby obejrzeć tę legendarną scenę na YouTube!)*
 
-[http://googleusercontent.com/image_collection/image_retrieval/3888067448764604939](https://www.youtube.com/watch?v=f-DgdMpSo7c)
+[![Dexter kradnący klucze](https://img.youtube.com/vi/f-DgdMpSo7c/hqdefault.jpg)](https://www.youtube.com/watch?v=f-DgdMpSo7c)
